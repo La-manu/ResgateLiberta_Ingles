@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/html/home.html" },
+    { "source": "/sobre", "destination": "/html/historia.html" },
+    { "source": "/contato", "destination": "/html/contato.html" },
+    { "source": "/produtos", "destination": "/html/doe.html" }
+  ]
+}
