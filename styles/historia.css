@@ -1,0 +1,703 @@
+@import url("https://fonts.googleapis.com/css2?family=Caprasimo&family=Changa+One:ital@0;1&family=Jersey+10&family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&family=Send+Flowers&family=Signika:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Aclonica&family=Amatic+SC:wght@400;700&family=Bungee&family=DynaPuff:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Pacifico&family=Playwrite+DE+SAS:wght@100..400&family=Playwrite+US+Modern:wght@100..400&family=Rock+Salt&display=swap");
+
+/* --- VARIÁVEIS DE COR --- */
+:root {
+  --blue: #9fb6db;
+  --nav-blue: #91a5d1; /* Ajustado para a cor do seu header no HTML */
+  --deep: #2f4057;
+  --accent: #1f3b57;
+  --card-bg: #f7f9fb;
+  --muted: #6a7a8b;
+  --body-bg: rgb(231, 243, 254); /* Cor de fundo do seu body no HTML */
+}
+
+/* --- ESTILOS GERAIS E RESET --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif; /* Usando Josefin Sans como principal */
+  background-color: var(--body-bg);
+  color: var(--deep);
+  overflow-x: hidden; /* Evita scroll horizontal */
+  background-color: rgb(231, 243, 254);
+}
+
+/* --- CABEÇALHO (HEADER) E NAVEGAÇÃO --- */
+header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  width: 100%;
+  background-color: var(--nav-blue); /* Usando variável de cor */
+  justify-content: space-between;
+  z-index: 10; /* Garante que o header fique acima de outros elementos */
+  position: relative; /* Necessário para z-index */
+  color: #f9f9f9;
+}
+
+.logo img {
+  width: 140px;
+  height: auto;
+  padding: 10px;
+}
+
+.main-nav {
+  /* Renomeei de .nav para .main-nav para evitar conflito */
+  display: flex; /* Para alinhar os dropdowns lado a lado */
+  gap: 10px; /* Espaço entre os dropdowns */
+
+}
+
+/* --- Dropdown Styles --- */
+.dropdown {
+  position: relative; /* Para o dropdown-content */
+  display: inline-block;
+}
+
+.dropdown .dropbtn {
+  font-family: "Josefin Sans", sans-serif; /* Consistência de fonte */
+  font-size: 20px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 20px;
+  background-color: inherit;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap; /* Evita que o texto do botão quebre */
+  font-weight: 600;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 100; /* Acima de outros elementos */
+  top: 100%; /* Para aparecer logo abaixo do botão */
+  left: 0;
+  border-radius: 4px;
+}
+
+.dropbtn {
+  color: var(--deep);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+
+.dropdown-content a {
+  color: var(--deep);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #555; /* Cor de hover para o botão */
+  border-radius: 5px;
+}
+
+
+footer {
+  max-width: 1100px;
+  margin: 18px auto 60px;
+  padding: 8px 20px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  color: #6e7485;
+}
+
+.History {
+  border-radius: 20px;
+  background-image: url("/img/trabalho.jpeg");
+    background-image:
+    radial-gradient(
+      circle at center,
+      #56648279 10%,
+      #bbc9e7d0 75%,
+      #a8bade 90%
+    ),
+    url("/img/trabalho.jpeg");
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 85%;
+  min-height: 100vh;
+  color: #f9f9f9;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+
+  flex-direction: column;
+  margin: auto auto;
+  margin-top: 50px;
+  box-shadow: rgba(0, 0, 0, 0.437) 0px 6px 20px 0px;
+}
+
+.History h1 {
+  font-size: 95px;
+  font-family: "Aclonica", sans-serif;
+  font-weight: 300;
+  color: rgb(255, 255, 255);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.826);
+  margin: auto auto;
+  display: flex;
+  justify-content: center;
+  
+}
+.origem {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.box1 {
+  margin-top: 20px;
+  font-size: 24px;
+  background-color: #6a7a8b;
+  border-radius: 20px;
+  width: 250px;
+  height: 500px;
+  padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.437) 0px 6px 20px 0px;
+}
+
+.box2 {
+  margin: 0 20px;
+  align-items: center;
+  border-radius: 20px;
+  height: 200px;
+  width: 600px;
+  align-items: center;
+    margin: auto auto;
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  flex-direction: column;
+}
+
+.box2 h2 {
+  font-size: 45px;
+  font-weight: 600;
+  text-align: center;
+  font-family: "Aclonica", sans-serif;
+  font-weight: 300;
+  color: rgb(255, 255, 255);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.826);
+  line-height: 1.2;
+  margin: 5px;
+}
+.box2 h3 {
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 150px 0 150px;
+  color: #7b96b6;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.722);
+  margin-bottom: 50px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.box3 {
+  margin-top: 20px;
+  font-size: 24px;
+  background-color: #6a7a8b;
+  border-radius: 20px;
+  width: 250px;
+  height: 500px;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.437) 0px 6px 20px 0px;
+}
+
+.howtoface {
+  width: 500;
+  margin-top: 50px;
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  padding: 25px;
+  font-size: 22px;
+  align-items: center;
+  font-size: 20px;
+  
+}
+
+.howtofaces {
+  width: 1300px;
+  align-items: center;
+  margin: auto auto;
+}
+
+.howtoface h1 {
+  font-size: 80px;
+  font-family: "Aclonica", sans-serif;
+  font-weight: 300;
+  color: rgb(82, 93, 154);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.826);
+  margin: auto auto;
+  display: flex;
+  justify-content: center;
+}
+
+.howtoface h2 {
+  font-size: 26px;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  color: #000000;
+}
+
+.card-combater img {
+    width: 750px;
+    height: auto;
+    padding: 5px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+      justify-content: flex-start;
+}
+
+.campanhas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    width: 100%; /* ocupa a largura total da tela */
+    max-width: 1500px; /* limita pra não esticar demais */
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+}
+
+.ajuda {
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+/* NOVO ESTILO: Para que o texto ocupe o espaço restante */
+.box-textocombater {
+  margin-top: 0px;
+  font-size: 24px;
+  background-color: #aec1e1;
+  border-radius: 20px;
+  width: 430px;
+  height: 450px;
+  padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.437) 0px 6px 20px 0px;
+}
+
+.box-textocombater h2 {
+  font-family: "Aclonica", sans-serif;
+}
+
+
+.howtoface button[type="submit"] {
+    display: block;
+    width: 30%;
+    padding: 10px;
+    background-color: rgb(36, 31, 79);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    font-size: 20px;
+    font-family: "Aclonica", sans-serif;
+    
+}
+  .howtoface button[type="submit"]:hover {
+    background-color: #f0572c;
+}
+
+.box-denuncie h2 {
+  font-family: "Aclonica", sans-serif;
+}
+
+.box-denuncie {
+  width: 1200px;
+  height: 200px;
+  margin: 20px auto 20px auto;
+  background-color: #fffffff3;
+  color: rgb(0, 0, 0);
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 25px;
+  font-size: 22px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.box-ajuda {
+  width: 400px;
+  height: 300px;
+  margin: 20px auto;
+  
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+ 
+  text-align: center;
+  padding: 25px;
+  font-size: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  float: left;
+  gap: 5px;
+  
+}
+
+.box-ajuda h2 {
+  font-size: 20;
+  font-family: "Aclonica", sans-serif;
+}
+
+.box-ajuda img {
+  display: block;
+  margin: 20px auto;
+  width: 60%;
+  border-radius: 10px;
+}
+
+.box-ajuda3 {
+  justify-self: center; 
+  align-self: center; 
+  border-radius: 15px;
+  padding: 20px;
+  width: 500px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.imagem-forms {
+  width: 500px;
+  height: 300px;
+  max-width: 400px;
+  border-radius: 15px;
+}
+
+.box-ajuda2 {
+  width: 400px;
+  height: 300px;
+  margin: 20px auto;
+  
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  
+  text-align: center;
+  padding: 25px;
+  font-size: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  float: right;
+  gap: 10px;
+}
+
+
+.box-ajuda2 h2 {
+  font-size: 20;
+  font-family: "Aclonica", sans-serif;
+}
+
+.form {
+border-radius: 20px;
+ 
+    background-image:
+    radial-gradient(
+      circle at center,
+      #5664823d 10%,
+      #0d214bc0 75%,
+      #0d1c39 90%
+    ),
+    url("https://s2-oglobo.glbimg.com/RnL9c7yzfpu8PZDlqvDT382O3FU=/0x0:3072x2048/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2022/W/E/qZnUWdRiy8we8l9JbzTQ/39534437-25072002-berg-silva-jb-ti-trabalho-infantil-nas-ruas-da-tijuca-vendedores-de-balas.jpg");
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 85%;
+  min-height: 85vh;
+  color: #f9f9f9;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  margin: auto auto;
+  margin-top: 50px;
+  box-shadow: rgba(0, 0, 0, 0.437) 0px 6px 20px 0px;
+  align-items: center;
+}
+
+
+
+
+.consequences {
+  margin: 60px;
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #91a5d1;
+  border-radius: 30px;
+  height: 50vh;
+}
+
+.consequences h1{
+  display: block;
+  font-size: 75px;;
+  color: rgb(255, 255, 255);
+  text-shadow: 3px 3px 0 #133b59;
+  margin-bottom: 10px;
+  font-family: "Aclonica", sans-serif;
+}
+
+.tipos h1 {
+
+  font-size: 85px;
+  color: rgb(255, 255, 255);
+  text-shadow: 3px 3px 0 #000000;
+  margin-bottom: 10px;
+  margin-top: 70px;
+  align-items: center;
+
+  text-align: center;
+}
+
+.tipos h2 {
+  display: block;
+  font-size: 35px;
+  color: #b9c7e4;
+  text-shadow: 3px 3px 0 #384a86;
+  margin-bottom: 10px;
+  align-items: center;
+  margin: 20px;
+  text-align: center;
+}
+
+.box-left {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  background-color: #cbd5e8;
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 25px;
+  font-size: 16px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  float: left;
+  gap: 10px;
+  margin: 30px;
+}
+
+.box-center {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 25px;
+  font-size: 15px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  float: left;
+  gap: 10px;
+}
+
+.box-right{
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  background-color: #cad6f0;
+  color: rgb(0, 0, 0);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 25px;
+  font-size: 16px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  float: left;
+  gap: 10px;
+  margin: 30px;
+}
+
+
+.box-consequencias {
+  width: 1300px;
+  min-height: 200px; /* troque height por min-height */
+  margin: 20px auto;
+  background-color: #ffffff;
+  color: #000;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 25px;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+
+}
+
+
+
+.box-consequencias h2 {
+  font-size: 20;
+  font-family: "Aclonica", sans-serif;
+}
+
+.valores-secao {
+    display: flex;
+
+    margin-top: 100px;
+    width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    gap: 30px;
+    text-align: center;
+    color: #213bcb;
+    position: relative;
+  z-index: 0;
+  margin-top: 150px; /* forçar espaço entre as seções */
+  clear: both;
+
+
+  
+  
+}
+
+.valor-item {
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #d1d7f8;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.valor-item i {
+
+    font-size: 2.5em;
+    color: #153ab2;
+    margin-bottom: 15px;
+
+    
+}
+
+.valor-item h3 {
+    color:#0d1c39;
+    margin: 0;
+    margin-bottom: 10px;
+    font-family: Aclonica;
+    
+}
+.valor-item h1 {
+  font-size: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+
+.data-box {
+    background-color: #ffffff; 
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    border-top: 5px solid #d3c3f6; 
+    transition: transform 0.3s ease;
+}
+
+.data-box:hover {
+    transform: translateY(-5px); 
+}
+
+
+.data-box h3 {
+    color: #000000;
+    margin-top: 0;
+    border-bottom: 2px solid #d3c3f6;
+    padding-bottom: 10px;
+}
+
+.data-box p, .data-box ul {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.data-box ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.data-box ul li {
+    margin-bottom: 8px;
+    font-weight: normal;
+}
+
+.data-box strong {
+    color: #2e4371; 
+    font-size: 1.1em;
+}
+
+
+#box3 ul li {
+    color: #2e4371;
+}
+#box3 strong {
+    color: #2e4371;
+    font-size: 1em;
+}
+
+
+#box4 strong {
+    color: #2e4371;
+    font-size: 1em;
+}

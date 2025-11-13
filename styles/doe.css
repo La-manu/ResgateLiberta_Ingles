@@ -1,0 +1,597 @@
+@import url("https://fonts.googleapis.com/css2?family=Caprasimo&family=Changa+One:ital@0;1&family=Jersey+10&family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&family=Send+Flowers&family=Signika:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Aclonica&family=Amatic+SC:wght@400;700&family=Bungee&family=DynaPuff:wght@400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Pacifico&family=Playwrite+DE+SAS:wght@100..400&family=Playwrite+US+Modern:wght@100..400&family=Rock+Salt&display=swap");
+:root {
+  --blue: #9fb6db;
+  --nav-blue: #91a5d1;
+  --deep: #2f4057;
+  --accent: #1f3b57;
+  --card-bg: #f7f9fb;
+  --muted: #6a7a8b;
+  --body-bg: rgb(231, 243, 254);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--body-bg);
+  color: var(--deep);
+  overflow-x: hidden;
+  font-family: "Josefin Sans", sans-serif; 
+}
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  width: 100%;
+  background-color: var(--nav-blue); 
+  justify-content: space-between;
+  z-index: 10; 
+  position: relative; 
+}
+
+.logo img {
+  width: 140px;
+  height: auto;
+  padding: 10px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.dropdown {
+  position: relative; 
+  display: inline-block;
+}
+
+.dropdown .dropbtn {
+  font-family: "Josefin Sans", sans-serif; 
+  font-size: 20px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 20px;
+  background-color: inherit;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 100; 
+  top: 100%; 
+  left: 0;
+  border-radius: 4px;
+}
+
+.dropbtn {
+  color: var(--deep);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a {
+  color: var(--deep);
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #555; 
+ border: #555;
+ border-radius: 5px;
+}
+
+.textdonate {
+  text-align: justify;
+  margin: 10px;
+}
+
+.textdonate h1 {
+  margin-top: 70px;
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.textdonate p {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  margin-left: 90px;
+  margin-right: 90px;
+}
+
+.boxdonate{
+  display: flex;
+  gap: 2px;
+  padding: 0px;
+  margin-bottom: 0px;
+  width: 1400px;
+  margin: 40px 40px 0px 40px;
+}
+.boxdonate h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #d8c954;
+  text-shadow: #0000009d 2px 2px 3px;
+}
+
+.boxdonate p {
+  font-family: "Poppins", sans-serif;
+  font-size: 21px;
+  margin-left: 70px;
+  margin-right: 70px;
+ text-align: justify;
+}
+
+.one-time-donation, .monthly-donations { 
+  flex: 1; 
+  padding: 1 5px;
+}
+
+.cardsdoe {
+
+  margin: 0px 40px 40px 40px;
+  text-align: center;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #91a5d1;
+  border-radius: 30px;
+}
+
+.cardsdoe h1{
+  display: block;
+  font-size: 80px;
+  color: rgb(255, 255, 255);
+  text-shadow: 3px 3px 0 #133b59;
+  margin-bottom: 10px;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cardsdoe h2 {
+  display: block;
+  font-size: 30px;
+  color: #133b59;
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: white;
+  margin: 10px;
+  margin-top: 20px;
+  width: 250px;
+  height: 250px;
+  border-top-left-radius:var(--radius);
+  border-top-right-radius:var(--radius);
+  border-radius: 20px;
+  padding:18px 12px 12px 12px;
+  text-align:center;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 8px 0px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  font-size: 30px ;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 20px;
+  color: #1f3c52;
+  line-height: 1.4;
+}
+
+.bttndoe {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 40px;
+  color: #f7f9fb;
+  margin: 50px;
+  width: 180px;
+  height: 65px;
+  background-color: #366798;
+  cursor: pointer;
+  border: none;
+  border-radius: 40px;
+}
+
+.bttndoe:hover {
+  background-color: #359f49;
+  transition: background-color 0.3s;
+}
+.cria1 img {
+  width: 470px;
+  height: auto;
+  margin-top: 20px;
+
+}
+#color1 {
+  color: #4CAF50; 
+}
+#color2 {
+  color: #d5e037; 
+}
+#color3 {
+  color: #FF9800; 
+}
+#color4 {
+  color: #3685f4; 
+}
+footer {
+  max-width: 1100px;
+  margin: 18px auto 60px;
+  padding: 8px 20px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .textdonate {
+    flex-direction: column; 
+    text-align: center;
+  }
+
+   .cards-container {
+    height: 350px; 
+    justify-content: center; 
+    gap: 10px;
+  }
+  h1 {
+    font-size: 36px;
+  }
+
+  .main-nav {
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+  .main-nav {
+    width: 100%;
+    justify-content: center;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    max-width: 400px; 
+    margin: 0 auto;
+  }
+  .dropdown .dropbtn {
+    font-size: 15px;
+    padding: 10px 12px;
+  }
+  .dropdown-content {
+    min-width: unset;
+    width: 100%;
+  }
+}
+
+    /* bloco principal */
+    .bloco {
+      background-color: #f97316;
+      color: #fff;
+      padding: 30px 10%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+      height: 400px;
+    }
+
+    .texto {
+      flex: 1 1 45%;
+      max-width: 600px;
+      align-items: center;
+    }
+
+    .texto h2 {
+      font-size: 60px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      font-family: "Aclonica";
+      color: #211f4b;
+    }
+
+    .texto p {
+      font-size: 1.3rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .botao {
+      display: inline-block;
+      background-color: #fff;
+      color: #f97316;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      margin-bottom: 20px;
+    }
+
+    .botao:hover {
+      transform: scale(1.05);
+      background-color: #fffaf0;
+    }
+
+    /* imagem que realmente sai da caixa */
+    .imagem img {
+      width: 550px;
+      border-radius: 20px;
+      position: relative;
+      top: -150px; /* força a sair do topo */
+      z-index: 10;
+    }
+
+    /* se quiser deixar ela fora do fluxo total */
+  .imagem {
+    position: absolute;
+    top: -0px; /* sobe menos */
+    right: 10%;
+  }
+
+
+    @media (max-width: 900px) {
+      .bloco {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 5% 80px;
+      }
+
+      .imagem {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin-top: 40px;
+        text-align: center;
+      }
+
+      .imagem img {
+        width: 80%;
+        top: 0;
+      }
+    }
+
+.bloco2 {
+  background-color: #6b5cc4;
+  color: #fff;
+      padding: 40px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+  height: 400px;
+    align-items: flex-end; /* joga tudo pra baixo */
+    
+}
+
+.texto2 { 
+  flex: 1 1 45%; 
+  max-width: 600px; 
+  display: flex;              /* vira um container flex */
+  flex-direction: column;     /* pra alinhar título, texto e botão em coluna */
+  align-items: flex-end;      /* joga tudo pra direita */
+  text-align: right;          /* texto alinhado à direita */
+  margin-left: auto;          /* empurra o bloco pro lado direito */
+}
+
+
+
+.texto2 h2 { 
+  font-size: 60px; 
+  font-weight: 600;
+   margin-bottom: 20px; 
+   font-family: "Aclonica"; 
+   color: #211f4b; 
+} 
+.texto2 p {
+  font-size: 1.3rem; 
+  line-height: 1.6; 
+  margin-bottom: 30px; 
+}
+    .botao {
+      display: inline-block;
+      background-color: #fff;
+      color: #f97316;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      
+    }
+
+    .botao:hover {
+      transform: scale(1.05);
+      background-color: #fffaf0;
+    }
+
+    /* imagem que realmente sai da caixa */
+    .imagem2 img {
+      width: 520px;
+      border-radius: 20px;
+      position: relative;
+      top: -120px; /* força a sair do topo */
+      z-index: 10;
+    }
+
+    /* se quiser deixar ela fora do fluxo total */
+  .imagem2 {
+    position: absolute;
+    top: -0px; /* sobe menos */
+    left: 10%;
+  }
+
+
+.box-elenco {
+  display: flex;
+  justify-content: center;
+  gap: 50px; /* espaçamento entre os personagens */
+  margin-top: 60px;
+  margin-bottom: 100px;
+  flex-wrap: wrap; /* se a tela for pequena, eles vão para baixo */
+    flex: 1 1 250px; /* ocupa menos espaço */
+
+  align-items: center;
+    flex: 1 1 250px; /* tamanho da coluna dos diretores */
+
+}
+
+.personagem {
+  text-align: center;
+  color: #283480;
+  width: 400px;
+  font-weight: 100;
+}
+
+.personagem h3 {
+  font-family: "Jersey 15", sans-serif;
+  font-size: 25px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+  margin-top: 20px;
+}
+
+.personagem img {
+  width: 150px;       /* tamanho da foto */
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%; /* deixa redonda */
+  border: 3px solid #fff; /* borda branca opcional */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+  margin-bottom: 20px;
+}
+
+.personagem img:hover {
+  transform: scale(1.05); /* efeito sutil ao passar o mouse */
+}
+
+.voluntarios {
+  flex: 1 1 250px; /* ocupa menos espaço */
+  margin-left: 10px;
+  margin-top: 110px;
+  margin-bottom: 100px;
+}
+
+.voluntarios h2 {
+
+  font-size: 70px;
+  font-family: 'Aclonica';
+  font-weight: 400;
+text-align: center;
+}
+
+
+.personagem p {
+  width: 300px;
+  height: 100px;
+  margin: auto auto;
+  color: #0e2b40;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.tabela {
+  margin: auto auto;
+}
+
+table {
+  margin: auto auto;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 120px;
+  margin-bottom: 120px;
+  background: #ffffff;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 20px rgba(47, 64, 87, 0.08);
+  font-family: 'Poppins', sans-serif;
+  color: #1f3b57;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  border:  4px #0e2b40 ;
+}
+thead {
+  background: #a9bfdc;
+  color: #1f3b57;
+  font-weight: 600;
+  width: 200px;
+}
+th, td {
+  padding: 16px 20px;
+  text-align: left;
+  vertical-align: top;
+}
+tbody tr:nth-child(even) {
+  background: #f7f9fb;
+}
+tbody tr:hover {
+  background: #e4ecf7;
+  transition: 0.3s ease;
+}
+td:first-child {
+  font-weight: 600;
+  width: 200px;
+  color: #2f4057;
+}
+td:last-child {
+  line-height: 1.7;
+  font-size: 18px;
+}
+th {
+  font-size: 20px;
+}
